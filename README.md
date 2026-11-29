@@ -4,7 +4,7 @@
 
 <br />
 
-<img src="assets/brand/profile-typing-amber.gif" width="480" alt="Software Engineer · Game Developer · AI Engineer · Always learning new things" />
+<img src="assets/brand/profile-typing-amber.gif" width="480" alt="Software Engineer · Game Developer · AI Engineer" />
 
 <p align="center">
   <img src="assets/social/linkedin.svg" width="34" height="34" alt="LinkedIn — Zense" title="LinkedIn: Zense" />
